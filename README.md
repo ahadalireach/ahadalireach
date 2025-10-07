@@ -42,18 +42,19 @@ I'm a **Full-Stack Software Engineer** who builds tech products that are fast, c
 
 | Name             | Description                                                                                                                                           | Demo                                       |
 | ---------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------ |
-| **MoneyMate** | Mobile finance app with multi-wallets, secure auth, and smart money insights. | [Demo](https://youtu.be/0Z-Z25B-mMI?si=2qJTUfas5eCZHEZ0) |
-| **Learneazy** | Full-stack LMS with secure payments, dashboards, analytics, and real-time notifications. | [Demo](https://learneazy.vercel.app) |
-| **Buyno**          | Multi-vendor e-commerce with order tracking, real-time chat, and Stripe/PayPal integration. | [Demo](https://buyno.vercel.app) |
-| **KisanBazar**   | Hackathon-winning platform connecting farmers and consumers for fresh, fair trade produce. | [Demo](https://kisanbazar.vercel.app)      |
-| **Gher.com**     | Real estate app for buying, selling, and exploring properties with over 10 advanced filters.                                             | [Demo](https://gher.vercel.app)            |
-| **Armostore**    | Clothing storefront with advanced filtering, smooth UI, and responsive design.                  | [Demo](https://armostore.ca)               |
-| **Projects Hub** | 10 interactive React projects deployed on AWS to showcase frontend and cloud skills.                                                                           | [Demo](http://13.60.247.46)                |
-| **Goal Pulse**   | Goal-tracking system for productivity-driven users to stay consistent with objectives.                                                               | [Demo](https://goalpulse.vercel.app)       |
-| **Book Dock**    | CRUD-based book management app with search by title and author.                                                         | [Demo](https://bookdock.vercel.app)        |
-| **Roomista**     | Rental discovery app to find rooms by budget and preferences.                                                         | [Demo](https://roomista.netlify.app)       |
-| **Fit Club**     | Fitness website delivering engaging content for health enthusiasts.                                                               | [Demo](https://thefitclub.netlify.app)     |
-| **Color Craft**  | Creative tool to explore and generate color palettes for design projects.                                                                                     | [Demo](https://colorcraft-web.netlify.app) |
+| **MoneyMate** | Mobile finance app with multi-wallets, secure auth, and smart money insights. | <a href="https://youtu.be/0Z-Z25B-mMI?si=2qJTUfas5eCZHEZ0" target="_blank">Demo</a> |
+| **Learneazy** | Full-stack LMS with secure payments, dashboards, analytics, and real-time notifications. | <a href="https://learneazy.vercel.app" target="_blank">Demo</a> |
+| **Buyno**          | Multi-vendor e-commerce with order tracking, real-time chat, and Stripe/PayPal integration. | <a href="https://buyno.vercel.app" target="_blank">Demo</a> |
+| **KisanBazar**   | Hackathon-winning platform connecting farmers and consumers for fresh, fair trade produce. | <a href="https://kisanbazar.vercel.app" target="_blank">Demo</a> |
+| **Gher.com**     | Real estate app for buying, selling, and exploring properties with over 10 advanced filters.                                             | <a href="https://gher.vercel.app" target="_blank">Demo</a> |
+| **Armostore**    | Clothing storefront with advanced filtering, smooth UI, and responsive design.                  | <a href="https://armostore.ca" target="_blank">Demo</a> |
+| **Projects Hub** | 10 interactive React projects deployed on AWS to showcase frontend and cloud skills.                                                                           | <a href="http://13.60.247.46" target="_blank">Demo</a> |
+| **Goal Pulse**   | Goal-tracking system for productivity-driven users to stay consistent with objectives.                                                               | <a href="https://goalpulse.vercel.app" target="_blank">Demo</a> |
+| **Book Dock**    | CRUD-based book management app with search by title and author.                                                         | <a href="https://bookdock.vercel.app" target="_blank">Demo</a> |
+| **Roomista**     | Rental discovery app to find rooms by budget and preferences.                                                         | <a href="https://roomista.netlify.app" target="_blank">Demo</a> |
+| **Fit Club**     | Fitness website delivering engaging content for health enthusiasts.                                                               | <a href="https://thefitclub.netlify.app" target="_blank">Demo</a> |
+| **Color Craft**  | Creative tool to explore and generate color palettes for design projects.                                                                                     | <a href="https://colorcraft-web.netlify.app" target="_blank">Demo</a> |
+
 
 ## Stats:
 
@@ -70,14 +71,22 @@ I'm a **Full-Stack Software Engineer** who builds tech products that are fast, c
 
 ## Contact Me:
 
-[![Medium](https://img.shields.io/badge/medium-0A0A0A?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@ahadalireach)
-[![Portfolio](https://img.shields.io/badge/Portfolio-255E63?style=for-the-badge&logo=About.me&logoColor=white)](http://ahadali.me/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ahadalireach)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white&link=mailto:ahadali.reach@gmail.com)](mailto:ahadali.reach@gmail.com)
+<a href="https://medium.com/@ahadalireach" target="_blank">
+  <img src="https://img.shields.io/badge/medium-0A0A0A?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"/>
+</a>
+<a href="http://ahadali.me/" target="_blank">
+  <img src="https://img.shields.io/badge/Portfolio-255E63?style=for-the-badge&logo=About.me&logoColor=white" alt="Portfolio"/>
+</a>
+<a href="https://linkedin.com/in/ahadalireach" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="mailto:ahadali.reach@gmail.com" target="_blank">
+  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+</a>
 
 ---
 
 <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="60"> <em><b>I love connecting with different people</b> so if you want to say <b>hi, I'll be happy to meet you more!</b> :)</em>
 
 <br>
-<p align="right" > Created with 🖤 by <a href="http://ahadali.netlify.app">Ahad Ali</a></p>
+<p align="right"> Created with 🖤 by <a href="http://ahadali.netlify.app" target="_blank">Ahad Ali</a></p>
