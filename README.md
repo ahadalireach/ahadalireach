@@ -1,92 +1,113 @@
-## Hey there 👋, my name is **Ahad Ali**
+<div align="center">
 
-I'm a **Full-Stack Software Engineer** who builds tech products that are fast, clean, and solve real business problems. I specialize in creating high-performance, user-focused platforms using modern technologies like React/Next.js, Node.js, MongoDB, and TypeScript, with a proven track record of building projects that deliver measurable results.
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A66C2,100:1B4DB1&height=170&section=header&text=AHAD%20ALI&fontSize=46&fontColor=FFFFFF&fontAlignY=40&desc=Full%20Stack%20AI%20Engineer%20%C2%B7%20Lahore%2C%20Pakistan&descSize=17&descAlignY=66" width="100%" alt="Ahad Ali, Full Stack AI Engineer" />
 
-## Core Technologies:
-
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Python](https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white)
-![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white)
-![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
-![Next.js](https://img.shields.io/badge/next%20js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
-![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=JSON%20web%20tokens&logoColor=white)
-![Axios](https://img.shields.io/badge/axios-671ddf?style=for-the-badge&logo=axios&logoColor=white)
-![JSON](https://img.shields.io/badge/json-5E5C5C?style=for-the-badge&logo=json&logoColor=white)
-![DJANGO](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=green)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=Postman&logoColor=white)
-![Firebase](https://img.shields.io/badge/firebase-ffca28?style=for-the-badge&logo=firebase&logoColor=black)
-![Cloudinary](https://img.shields.io/badge/cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white)
-![AWS](https://img.shields.io/badge/Amazon_AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/kubernetes-326ce5.svg?&style=for-the-badge&logo=kubernetes&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Markdown](https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white)
-
-## Projects:
-
-| Name             | Description                                                                                                                                           | Demo                                       |
-| ---------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------ |
-| **MoneyMate** | Mobile finance app with multi-wallets, secure auth, and smart money insights. | <a href="https://youtu.be/0Z-Z25B-mMI?si=2qJTUfas5eCZHEZ0" target="_blank">Demo</a> |
-| **Learneazy** | Full-stack LMS with secure payments, dashboards, analytics, and real-time notifications. | <a href="https://learneazy.vercel.app" target="_blank">Demo</a> |
-| **Buyno**          | Multi-vendor e-commerce with order tracking, real-time chat, and Stripe/PayPal integration. | <a href="https://buyno.vercel.app" target="_blank">Demo</a> |
-| **KisanBazar**   | Hackathon-winning platform connecting farmers and consumers for fresh, fair trade produce. | <a href="https://kisanbazar.vercel.app" target="_blank">Demo</a> |
-| **Gher.com**     | Real estate app for buying, selling, and exploring properties with over 10 advanced filters.                                             | <a href="https://gher.vercel.app" target="_blank">Demo</a> |
-| **Armostore**    | Clothing storefront with advanced filtering, smooth UI, and responsive design.                  | <a href="https://armostore.ca" target="_blank">Demo</a> |
-| **Projects Hub** | 10 interactive React projects deployed on AWS to showcase frontend and cloud skills.                                                                           | <a href="http://13.60.247.46" target="_blank">Demo</a> |
-| **Goal Pulse**   | Goal-tracking system for productivity-driven users to stay consistent with objectives.                                                               | <a href="https://goalpulse.vercel.app" target="_blank">Demo</a> |
-| **Book Dock**    | CRUD-based book management app with search by title and author.                                                         | <a href="https://bookdock.vercel.app" target="_blank">Demo</a> |
-| **Roomista**     | Rental discovery app to find rooms by budget and preferences.                                                         | <a href="https://roomista.netlify.app" target="_blank">Demo</a> |
-| **Fit Club**     | Fitness website delivering engaging content for health enthusiasts.                                                               | <a href="https://thefitclub.netlify.app" target="_blank">Demo</a> |
-| **Color Craft**  | Creative tool to explore and generate color palettes for design projects.                                                                                     | <a href="https://colorcraft-web.netlify.app" target="_blank">Demo</a> |
-
-
-## Stats:
-
-<!-- &nbsp;[![](https://img.shields.io/github/followers/ahadalireach?style=flat&color=blue&label=Followers&logo=github)](https://github.com/ahadalireach) -->
-
-![Profile Views](https://komarev.com/ghpvc/?username=ahadalireach&style=flat&color=blue)
-[![Wakatime](https://wakatime.com/badge/user/a92708f1-dfb3-4dcf-823a-229445dc4289.svg)](https://wakatime.com/@a92708f1-dfb3-4dcf-823a-229445dc4289)
-<img src="https://img.shields.io/badge/Languages-Javascript | React | Node | Express | MongoDB | SQL-green.svg" alt="Ahad Ali's languages" />
-
-| <img src="https://github-readme-stats.vercel.app/api?username=ahadalireach&show_icons=true&theme=tokyonight&count_private=true&include_all_commits=true&hide_border=true" alt="Ahad Ali GitHub Stats" /> | <img src="https://github-readme-streak-stats.herokuapp.com/?user=ahadalireach&theme=tokyonight&count_private=true&include_all_commits=true&hide_border=true" /> |
-| -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahadalireach&layout=compact" style="width: 100%; height: 230px;" />
-
-## Contact Me:
-
-<a href="https://medium.com/@ahadalireach" target="_blank">
-  <img src="https://img.shields.io/badge/medium-0A0A0A?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"/>
-</a>
-<a href="http://ahadali.me/" target="_blank">
-  <img src="https://img.shields.io/badge/Portfolio-255E63?style=for-the-badge&logo=About.me&logoColor=white" alt="Portfolio"/>
-</a>
-<a href="https://linkedin.com/in/ahadalireach" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-<a href="mailto:ahadali.reach@gmail.com" target="_blank">
-  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+<a href="https://ahadali.netlify.app">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3200&pause=900&color=1B4DB1&center=true&vCenter=true&width=680&lines=Full+stack+AI+engineering%2C+end+to+end;AI+agents+%C2%B7+Web+apps+%C2%B7+CRM+automation;The+model+is+the+easy+part" alt="Full stack AI engineering, end to end" />
 </a>
 
----
+<br/>
 
-<img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="60"> <em><b>I love connecting with different people</b> so if you want to say <b>hi, I'll be happy to meet you more!</b> :)</em>
+<a href="https://ahadali.netlify.app"><img src="https://img.shields.io/badge/Portfolio-1B4DB1?style=for-the-badge&logo=safari&logoColor=white" /></a>
+<a href="https://linkedin.com/in/ahadalireach"><img src="https://img.shields.io/badge/LinkedIn-1B4DB1?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://medium.com/@ahadalireach"><img src="https://img.shields.io/badge/Writing-1B4DB1?style=for-the-badge&logo=medium&logoColor=white" /></a>
+<a href="mailto:ahadalireach@gmail.com"><img src="https://img.shields.io/badge/Email-1B4DB1?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
-<br>
-<p align="right"> Created with 🖤 by <a href="http://ahadali.netlify.app" target="_blank">Ahad Ali</a></p>
+</div>
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/AI_agents_in_production-1B4DB1?style=flat-square" />
+<img src="https://img.shields.io/badge/1%2C637_contributions_this_year-1B4DB1?style=flat-square" />
+<img src="https://img.shields.io/badge/Actively_mentoring_40%2B_students-1B4DB1?style=flat-square" />
+
+</div>
+
+<br/>
+
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=1B4DB1&height=2&section=header" width="100%" />
+<h3>&nbsp;<br/>Now</h3>
+</div>
+
+> <img src="https://img.shields.io/badge/CallJess-0A2A5E?style=for-the-badge" />
+>
+> AI receptionist service for veterinary clinics. Agent behaviour on Retell, the FastAPI layer it calls mid conversation, the Next.js portal clinics run it from.
+
+> <img src="https://img.shields.io/badge/Dev%20Weekends-0A2A5E?style=for-the-badge" />
+>
+> Actively mentoring 40+ students, with technical sessions on DSA and engineering fundamentals.
+
+> <img src="https://img.shields.io/badge/Building-0A2A5E?style=for-the-badge" />
+>
+> VoiceyBill, open source. Expense tracking by voice and receipt scanning on web and mobile, and I lead the contributor team on it through Summer of Code.
+
+<br/>
+
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=1B4DB1&height=2&section=header" width="100%" />
+<h3>&nbsp;<br/>Stack</h3>
+</div>
+
+> <img src="https://img.shields.io/badge/AI-0A2A5E?style=flat-square" /> &nbsp; <img src="https://img.shields.io/badge/OpenAI-1B4DB1?style=flat-square&logo=openai&logoColor=white" /> <img src="https://img.shields.io/badge/Anthropic-1B4DB1?style=flat-square&logo=anthropic&logoColor=white" /> <img src="https://img.shields.io/badge/Gemini-1B4DB1?style=flat-square&logo=googlegemini&logoColor=white" /> <img src="https://img.shields.io/badge/Groq-1B4DB1?style=flat-square" /> <img src="https://img.shields.io/badge/LangChain-1B4DB1?style=flat-square&logo=langchain&logoColor=white" /> <img src="https://img.shields.io/badge/LangGraph-1B4DB1?style=flat-square" /> <img src="https://img.shields.io/badge/MCP-1B4DB1?style=flat-square" /> <img src="https://img.shields.io/badge/RAG-1B4DB1?style=flat-square" />
+
+> <img src="https://img.shields.io/badge/VOICE-0A2A5E?style=flat-square" /> &nbsp; <img src="https://img.shields.io/badge/Retell%20AI-1B4DB1?style=flat-square" /> <img src="https://img.shields.io/badge/Twilio-1B4DB1?style=flat-square&logo=twilio&logoColor=white" />
+
+> <img src="https://img.shields.io/badge/BACKEND-0A2A5E?style=flat-square" /> &nbsp; <img src="https://img.shields.io/badge/Python-1B4DB1?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/FastAPI-1B4DB1?style=flat-square&logo=fastapi&logoColor=white" /> <img src="https://img.shields.io/badge/Node.js-1B4DB1?style=flat-square&logo=nodedotjs&logoColor=white" /> <img src="https://img.shields.io/badge/Nest.js-1B4DB1?style=flat-square&logo=nestjs&logoColor=white" /> <img src="https://img.shields.io/badge/Socket.IO-1B4DB1?style=flat-square&logo=socketdotio&logoColor=white" />
+
+> <img src="https://img.shields.io/badge/FRONTEND-0A2A5E?style=flat-square" /> &nbsp; <img src="https://img.shields.io/badge/Next.js-1B4DB1?style=flat-square&logo=nextdotjs&logoColor=white" /> <img src="https://img.shields.io/badge/React-1B4DB1?style=flat-square&logo=react&logoColor=white" /> <img src="https://img.shields.io/badge/React%20Native-1B4DB1?style=flat-square&logo=react&logoColor=white" /> <img src="https://img.shields.io/badge/TypeScript-1B4DB1?style=flat-square&logo=typescript&logoColor=white" /> <img src="https://img.shields.io/badge/Tailwind-1B4DB1?style=flat-square&logo=tailwindcss&logoColor=white" />
+
+> <img src="https://img.shields.io/badge/DATA-0A2A5E?style=flat-square" /> &nbsp; <img src="https://img.shields.io/badge/MongoDB-1B4DB1?style=flat-square&logo=mongodb&logoColor=white" /> <img src="https://img.shields.io/badge/PostgreSQL-1B4DB1?style=flat-square&logo=postgresql&logoColor=white" /> <img src="https://img.shields.io/badge/Redis-1B4DB1?style=flat-square&logo=redis&logoColor=white" />
+
+> <img src="https://img.shields.io/badge/INFRA-0A2A5E?style=flat-square" /> &nbsp; <img src="https://img.shields.io/badge/AWS-1B4DB1?style=flat-square&logo=amazonwebservices&logoColor=white" /> <img src="https://img.shields.io/badge/Docker-1B4DB1?style=flat-square&logo=docker&logoColor=white" /> <img src="https://img.shields.io/badge/Vercel-1B4DB1?style=flat-square&logo=vercel&logoColor=white" /> <img src="https://img.shields.io/badge/GitHub%20Actions-1B4DB1?style=flat-square&logo=githubactions&logoColor=white" />
+
+> <img src="https://img.shields.io/badge/BUSINESS-0A2A5E?style=flat-square" /> &nbsp; <img src="https://img.shields.io/badge/GoHighLevel-1B4DB1?style=flat-square" /> <img src="https://img.shields.io/badge/n8n-1B4DB1?style=flat-square&logo=n8n&logoColor=white" /> <img src="https://img.shields.io/badge/Stripe-1B4DB1?style=flat-square&logo=stripe&logoColor=white" />
+
+<br/>
+
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=1B4DB1&height=2&section=header" width="100%" />
+<h3>&nbsp;<br/>Selected work</h3>
+</div>
+
+> <img src="https://img.shields.io/badge/VoiceyBill-0A2A5E?style=for-the-badge" />
+>
+> Log an expense by talking to it, photographing a receipt, or typing it. Web and mobile, fully open source, and I lead the contributor team on it.
+>
+> <img src="https://img.shields.io/badge/React-1B4DB1?style=flat-square" /> <img src="https://img.shields.io/badge/React%20Native-1B4DB1?style=flat-square" /> <img src="https://img.shields.io/badge/Nest.js-1B4DB1?style=flat-square" /> <img src="https://img.shields.io/badge/MongoDB-1B4DB1?style=flat-square" /> <img src="https://img.shields.io/badge/Redis-1B4DB1?style=flat-square" /> &nbsp; <a href="https://github.com/voiceyBill/voiceyBill-web">Repository</a> &nbsp;·&nbsp; <a href="https://voiceybill.com">Live</a>
+
+> <img src="https://img.shields.io/badge/KisanBazar-0A2A5E?style=for-the-badge" />
+>
+> Farmers list produce, consumers buy direct, no middle layer. Built in five hours and won the hackathon.
+>
+> <img src="https://img.shields.io/badge/React-1B4DB1?style=flat-square" /> <img src="https://img.shields.io/badge/Node.js-1B4DB1?style=flat-square" /> <img src="https://img.shields.io/badge/Express-1B4DB1?style=flat-square" /> <img src="https://img.shields.io/badge/MongoDB-1B4DB1?style=flat-square" /> &nbsp; <a href="https://github.com/ahadalireach/kisanbazar">Repository</a> &nbsp;·&nbsp; <a href="https://kisanbazar.vercel.app">Live</a>
+
+> <img src="https://img.shields.io/badge/Medeaz-0A2A5E?style=for-the-badge" />
+>
+> A doctor speaks a prescription in English, Urdu, or Roman Urdu and it comes back as validated structured data in the patient record. Three portals for patients, doctors, and clinic admins, a real time clinic queue, and Gemini with a Groq fallback.
+>
+> <img src="https://img.shields.io/badge/Next.js-1B4DB1?style=flat-square" /> <img src="https://img.shields.io/badge/Express-1B4DB1?style=flat-square" /> <img src="https://img.shields.io/badge/Gemini%20%2B%20Groq-1B4DB1?style=flat-square" /> <img src="https://img.shields.io/badge/MongoDB-1B4DB1?style=flat-square" /> <img src="https://img.shields.io/badge/Redis-1B4DB1?style=flat-square" /> <img src="https://img.shields.io/badge/Socket.IO-1B4DB1?style=flat-square" /> &nbsp; <a href="https://github.com/ahadalireach/medeaz">Repository</a> &nbsp;·&nbsp; <a href="https://medeaz.vercel.app">Live</a>
+
+> <img src="https://img.shields.io/badge/Learneazy-0A2A5E?style=for-the-badge" />
+>
+> A course platform where the video genuinely cannot be screen recorded, which was the whole reason the client needed it. DRM, Stripe checkout, in-lesson Q and A, revenue analytics.
+>
+> <img src="https://img.shields.io/badge/Next.js-1B4DB1?style=flat-square" /> <img src="https://img.shields.io/badge/TypeScript-1B4DB1?style=flat-square" /> <img src="https://img.shields.io/badge/Express-1B4DB1?style=flat-square" /> <img src="https://img.shields.io/badge/MongoDB-1B4DB1?style=flat-square" /> <img src="https://img.shields.io/badge/Stripe-1B4DB1?style=flat-square" /> <img src="https://img.shields.io/badge/VideoCipher-1B4DB1?style=flat-square" /> &nbsp; <a href="https://github.com/ahadalireach/learneazy">Repository</a> &nbsp;·&nbsp; <a href="https://learneazy.vercel.app">Live</a>
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=1B4DB1&height=2&section=header" width="100%" />
+
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ahadalireach&custom_title=Contributions&hide_border=true&bg_color=00000000&color=1B4DB1&line=1B4DB1&point=0A66C2&area=true&area_color=1B4DB1&title_color=1B4DB1&radius=8" width="100%" alt="Contribution activity" />
+
+</div>
+
+<br/>
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1B4DB1,100:0A66C2&height=120&section=footer&text=Building%20with%20AI%3F%20Let%27s%20talk.&fontSize=24&fontColor=FFFFFF&fontAlignY=45&desc=ahadalireach%40gmail.com%20%C2%B7%20ahadali.netlify.app&descSize=14&descAlignY=72" width="100%" />
+
+</div>
