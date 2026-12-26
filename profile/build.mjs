@@ -102,6 +102,23 @@ const page = (w, h, body, css = "") =>
   `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}"><style>@font-face{font-family:G;src:url(data:font/woff2;base64,${font}) format("woff2");font-weight:300 700}text{font-family:G,system-ui,sans-serif}${css}</style>${body}</svg>\n`;
 const sheet = (w, h, c) => `<rect x=".5" y=".5" width="${w - 1}" height="${h - 1}" rx="16" fill="none" stroke="${c.rule}"/>`;
 
+/** A voice wave in small squares. It fades in from the left and skips any square that would sit behind text. */
+const wave = (w, h, mid, tall, from, behindText) => {
+  let seed = 7, out = "";
+  const next = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+  for (let x = Math.ceil((w * from) / 11) * 11; x < w - 10; x += 11) {
+    const show = Math.min(1, (x / w - from) / (1 - from) / 0.6);
+    const shape = 0.3 + 0.7 * Math.abs(Math.sin((x / w) * 11 + 0.6) * Math.cos((x / w) * 4));
+    const reach = Math.round((tall * shape * (0.45 + 0.55 * next())) / 11);
+    for (let j = -reach; j <= reach; j++) {
+      const y = mid + j * 11, green = next() < 0.06;
+      if (y < 8 || y > h - 14 || behindText(x, y)) continue;
+      out += `<rect x="${x}" y="${y}" width="7.5" height="7.5" rx="1.5" fill="${green ? "#3f9c68" : "#7fa3da"}" opacity="${(show * (0.62 - (0.42 * Math.abs(j)) / (reach + 1))).toFixed(2)}"/>`;
+    }
+  }
+  return out;
+};
+
 function header(c, small) {
   const w = small ? 480 : 1000, pad = small ? 28 : 40, size = small ? 22 : 21;
   const role = wrap(me.role, size, w - pad * 2);
@@ -122,7 +139,7 @@ function header(c, small) {
     return `<path d="M${x} ${y}h${cw}${col ? `M${x} ${y}v${ch}` : ""}" stroke="${c.rule}" fill="none"/>${text(left, y + (small ? 46 : 46), small ? 36 : 32, c.ink, n, `${strong} letter-spacing="-.9"`)}${block(left, y + (small ? 76 : 74), fs, small ? 25 : 22, c.soft, t)}`;
   }).join("");
   const h = top + ch * (4 / cols);
-  return page(w, h, `${sheet(w, h, c)}${text(pad, small ? 78 : 88, small ? 50 : 60, c.ink, me.name, `${strong} letter-spacing="-1.8"`)}${now}${block(pad, small ? 116 : 134, size, 31, c.soft, role)}${facts}`, css);
+  return page(w, h, `${sheet(w, h, c)}${small ? wave(w, top, nowY + 8, 62, 0.45, (x, y) => y < nowY - 26) : wave(w, top, 86, 92, 0.5, (x, y) => x < pad + wide(me.role, size) + 14 && y > 104)}${text(pad, small ? 78 : 88, small ? 50 : 60, c.ink, me.name, `${strong} letter-spacing="-1.8"`)}${now}${block(pad, small ? 116 : 134, size, 31, c.soft, role)}${facts}`, css);
 }
 
 // Headings sit on their own strip, so they read as part of the same set.
