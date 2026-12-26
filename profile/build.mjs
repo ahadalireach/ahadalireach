@@ -33,7 +33,7 @@ const sections = [
   },
   {
     title: "Mentoring", sub: "Live sessions, free on YouTube.",
-    rows: [{ id: "devweekends", name: "Dev Weekends", line: "Mentor, volunteer", when: "Mar 2026 – Present", url: "https://devweekends.com", points: ["Mentoring 20+ students in a 20K+ non-profit engineering community.", "Guiding them from fundamentals to solving problems on their own."] }],
+    rows: [{ id: "devweekends", name: "Dev Weekends", line: "Mentor, volunteer", when: "Mar 2026 – Present", url: "https://devweekends.com", points: ["Mentoring 20+ students in a 30K+ non-profit engineering community.", "Guiding them from fundamentals to solving problems on their own."] }],
     cards: [
       { id: "talk-binary-search", name: "Modified binary search", play: true, url: "https://www.youtube.com/watch?v=-isq3tPlECI", text: "Adapting binary search to problems where the plain version doesn't fit." },
       { id: "talk-sliding-window", name: "Sliding window", play: true, url: "https://www.youtube.com/watch?v=cV7Ma7Xiq1Y", text: "Solving problems with one moving window instead of nested loops." },
