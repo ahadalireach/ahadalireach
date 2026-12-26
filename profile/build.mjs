@@ -6,7 +6,7 @@ const pulls = (q) => `https://github.com/search?q=${encodeURIComponent(`is:pr ${
 
 const me = {
   name: "Ahad Ali",
-  role: "Full Stack AI Engineer building voice agents that run real operations.",
+  role: "Full Stack AI Engineer building voice agents that answer real calls.",
   now: ["Open sourcing", "Mentoring students", "Building agents", "Working on PetClub"],
   facts: [
     ["5+", "voice agents in production"],
