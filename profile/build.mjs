@@ -56,8 +56,12 @@ const pictures = { "Retell AI": "logo-retell" };
 
 // ---------------------------------------------------------------- drawing
 
-// One dark look for everyone, also for people who use GitHub in light mode.
-const colours = { paper: "#1b1a17", ink: "#f2f1ed", soft: "#aeaba0", rule: "#3a3832", green: "#4cb878", fill: "#282722" };
+// Cards have no background, so they take the colour of whichever GitHub theme the visitor uses.
+// Only the text, lines and icons change between light and dark.
+const looks = {
+  light: { name: "light", ink: "#1f2328", soft: "#59636e", rule: "#d1d9e0", green: "#1a7f37", fill: "#818b981f", onInk: "#ffffff" },
+  dark: { name: "dark", ink: "#f0f6fc", soft: "#9da7b3", rule: "#656c7666", green: "#3fb950", fill: "#656c7633", onInk: "#1f2328" },
+};
 const here = new URL("./", import.meta.url);
 const source = (f) => readFileSync(new URL(`source/${f}`, here));
 const b64 = (f) => source(f).toString("base64");
@@ -87,15 +91,16 @@ const text = (x, y, size, fill, s, more = "") => `<text x="${x}" y="${y}" font-s
 const strong = 'font-weight="500"';
 const block = (x, y, size, gap, fill, lines) => lines.map((l, i) => text(x, y + i * gap, size, fill, l)).join("");
 const image = (f, x, y, w, h, r) => `<clipPath id="c-${f}"><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}"/></clipPath><image href="data:image/webp;base64,${b64(`${f}.webp`)}" x="${x}" y="${y}" width="${w}" height="${h}" preserveAspectRatio="xMidYMin slice" clip-path="url(#c-${f})"/>`;
-const symbol = (id, x, y, size) => {
-  // Black and deep brand colours are lifted so they show on the dark cards.
-  const art = symbols[id].replace(/fill="#(000|101010)"/g, `fill="${colours.ink}"`).replace(/#0c4b33/g, "#44b78b").replace(/#635bff/g, "#8b85ff").replace(/#4169e1/g, "#7b9bff");
+const symbol = (id, x, y, size, c) => {
+  let art = symbols[id];
+  // Black and deep brand colours are lifted so they show on a dark page.
+  if (c.name === "dark") art = art.replace(/fill="#(000|101010)"/g, `fill="${c.ink}"`).replace(/#0c4b33/g, "#44b78b").replace(/#635bff/g, "#8b85ff").replace(/#4169e1/g, "#7b9bff");
   return `<svg x="${x}" y="${y}" width="${size}" height="${size}" viewBox="0 0 24 24">${art}</svg>`;
 };
 const lineIcon = (id, x, y, size, colour) => `<svg x="${x}" y="${y}" width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="${colour}" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${symbols[id]}</svg>`;
 const page = (w, h, body, css = "") =>
   `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}"><style>@font-face{font-family:G;src:url(data:font/woff2;base64,${font}) format("woff2");font-weight:300 700}text{font-family:G,system-ui,sans-serif}${css}</style>${body}</svg>\n`;
-const sheet = (w, h, c) => `<rect x=".5" y=".5" width="${w - 1}" height="${h - 1}" rx="16" fill="${c.paper}" stroke="${c.rule}"/>`;
+const sheet = (w, h, c) => `<rect x=".5" y=".5" width="${w - 1}" height="${h - 1}" rx="16" fill="none" stroke="${c.rule}"/>`;
 
 function header(c, small) {
   const w = small ? 480 : 1000, pad = small ? 28 : 40, size = small ? 22 : 21;
@@ -120,7 +125,7 @@ function header(c, small) {
   return page(w, h, `${sheet(w, h, c)}${text(pad, small ? 78 : 88, small ? 50 : 60, c.ink, me.name, `${strong} letter-spacing="-1.8"`)}${now}${block(pad, small ? 116 : 134, size, 31, c.soft, role)}${facts}`, css);
 }
 
-// Headings sit on their own strip, so they stay readable on a light page too.
+// Headings sit on their own strip, so they read as part of the same set.
 const heading = (s) => (c, small) => {
   const w = small ? 480 : 1000, pad = small ? 24 : 28;
   const title = text(pad, small ? 46 : 41, small ? 32 : 27, c.ink, s.title, `${strong} letter-spacing="-.5"`);
@@ -156,7 +161,7 @@ const row = (r) => (c, small) => {
       if (cx + cw > w - pad) { cx = left; y += ch + 9; }
       out += `<rect x="${cx + 0.5}" y="${y + 0.5}" width="${cw}" height="${ch}" rx="7" fill="${c.fill}" stroke="${c.rule}"/>`;
       const is = small ? 19 : 17, iy = y + (ch - is) / 2;
-      out += pictures[t] ? `<g>${image(pictures[t], cx + 9, iy, is, is, 3)}</g>` : symbol(icons[t], cx + 9, iy, is);
+      out += pictures[t] ? `<g>${image(`${pictures[t]}-${c.name}`, cx + 9, iy, is, is, 3)}</g>` : symbol(icons[t], cx + 9, iy, is, c);
       out += text(cx + is + 16, y + ch / 2 + cs * 0.36, cs, c.ink, t, strong);
       cx += cw + 9;
     }
@@ -178,16 +183,16 @@ const card = (p, i, all) => (c, small) => {
   const last = y + (Math.max(...names.map((l) => l.length)) - 1) * gap;
   const h = small ? last + 30 : last + 30 + (Math.max(...texts.map((l) => l.length)) - 1) * 25 + 32;
   const badge = !p.play ? "" : small
-    ? `<rect x="18" y="${ih - 48}" width="60" height="42" rx="21" fill="#22211c"/>${symbol("i-youtube", 35, ih - 40, 26)}`
-    : `<rect x="18" y="${ih - 40}" width="84" height="34" rx="17" fill="#22211c"/>${symbol("i-youtube", 30, ih - 33, 20)}${text(57, ih - 17, 15.5, "#fff", "Play", strong)}`;
+    ? `<rect x="18" y="${ih - 48}" width="60" height="42" rx="21" fill="#22211c"/>${symbol("i-youtube", 35, ih - 40, 26, c)}`
+    : `<rect x="18" y="${ih - 40}" width="84" height="34" rx="17" fill="#22211c"/>${symbol("i-youtube", 30, ih - 33, 20, c)}${text(57, ih - 17, 15.5, "#fff", "Play", strong)}`;
   return page(Math.round(slot * 100) / 100, h, `<g transform="translate(${x})">${sheet(w, h, c)}${image(p.id, 6.5, 6.5, iw - 1, ih, 10.5)}<path d="M6 ${6 + ih}h${iw}" stroke="${c.rule}"/><rect x="6" y="6" width="${iw}" height="${h - 12}" rx="11" fill="none" stroke="${c.rule}"/>${badge}${block(left, y, name, gap, c.ink, names[i]).replace(/<text/g, `<text ${strong}`)}${small ? "" : block(left, last + 30, size, 25, c.soft, texts[i])}</g>`);
 };
 
 const button = ([label, icon], main) => (c) => {
   const dark = main, w = Math.round(wide(label, 16) + (icon ? 56 : 36));
-  const colour = dark ? c.paper : c.ink;
-  const art = !icon ? "" : ["file", "mail", "out"].includes(icon) ? lineIcon(icon, 15, 13, 18, colour) : `<g fill="${colour}">${symbol(icon, 16, 14, 16)}</g>`;
-  return page(w, 44, `<rect x=".5" y=".5" width="${w - 1}" height="43" rx="10" fill="${dark ? c.ink : c.paper}" stroke="${c.rule}"/>${art}${text(icon ? 41 : 18, 27.5, 16, colour, label, strong)}`);
+  const colour = dark ? c.onInk : c.ink;
+  const art = !icon ? "" : ["file", "mail", "out"].includes(icon) ? lineIcon(icon, 15, 13, 18, colour) : `<g fill="${colour}">${symbol(icon, 16, 14, 16, c)}</g>`;
+  return page(w, 44, `<rect x=".5" y=".5" width="${w - 1}" height="43" rx="10" fill="${dark ? c.ink : "none"}" stroke="${c.rule}"/>${art}${text(icon ? 41 : 18, 27.5, 16, colour, label, strong)}`);
 };
 
 // ---------------------------------------------------------------- README
@@ -195,15 +200,15 @@ const button = ([label, icon], main) => (c) => {
 rmSync(new URL("images", here), { recursive: true, force: true });
 mkdirSync(new URL("images", here), { recursive: true });
 
-/** Draws a picture for desktop and phone, and returns the tag that picks the right one. */
+/** Draws a picture for light, dark and phone, and returns the tag that picks the right one. */
 function picture(id, draw, alt, size, phone = true) {
-  const src = (small) => {
-    const file = `${id}${small ? "-small" : ""}.svg`;
-    writeFileSync(new URL(`images/${file}`, here), draw(colours, small));
+  const src = (look, small) => {
+    const file = `${id}-${look}${small ? "-small" : ""}.svg`;
+    writeFileSync(new URL(`images/${file}`, here), draw(looks[look], small));
     return `./profile/images/${file}`;
   };
-  const small = phone ? `<source media="(max-width: 767px)" srcset="${src(true)}">` : "";
-  return `<picture>${small}<img src="${src(false)}" ${size} alt="${safe(alt)}"></picture>`;
+  const small = phone ? `<source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="${src("dark", true)}"><source media="(max-width: 767px)" srcset="${src("light", true)}">` : "";
+  return `<picture>${small}<source media="(prefers-color-scheme: dark)" srcset="${src("dark", false)}"><img src="${src("light", false)}" ${size} alt="${safe(alt)}"></picture>`;
 }
 const slug = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-");
 const link = (url, inside) => `<a href="${safe(url)}">${inside}</a>`;
