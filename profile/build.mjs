@@ -32,7 +32,7 @@ const sections = [
     ],
   },
   {
-    title: "Mentoring", sub: "Live sessions, free on YouTube.",
+    title: "Mentoring", sub: "Live sessions, free on YouTube.", more: ["Many more on YouTube", "https://www.youtube.com/playlist?list=PL_yEmchnldCM1CltEJXiZBqbFE417wxOv"],
     rows: [{ id: "devweekends", name: "Dev Weekends", line: "Mentor, volunteer", when: "Mar 2026 – Present", url: "https://devweekends.com", points: ["Mentoring 20+ students in a 30K+ non-profit engineering community.", "Guiding them from fundamentals to solving problems on their own."] }],
     cards: [
       { id: "talk-binary-search-2", name: "Modified binary search, part 2", play: true, url: "https://www.youtube.com/watch?v=KQdAbMKFbnw", text: "More LeetCode problems, carrying on from part one." },
@@ -246,6 +246,7 @@ for (const s of sections) {
     const n = s.cards.length === 4 ? 2 : s.cards.length;
     for (let k = 0; k < s.cards.length; k += n) parts.push(`<p>${s.cards.slice(k, k + n).map((p, i, line) => link(p.url, picture(p.id, card(p, i, line), `${p.name}. ${p.text}`, `width="${n === 2 ? 50 : 33.33}%"`))).join("")}</p>`);
   }
+  if (s.more) parts.push(`<p>${link(s.more[1], picture(`link-${slug(s.more[0])}`, button([s.more[0], "out"]), s.more[0], 'height="38"', false))}</p>`);
 }
 parts.push(`<p align="center"><br>${connect.map((b) => link(b[2], picture(`button-${slug(b[0])}`, button(b, !b[1]), b[0], 'height="40"', false))).join(" ")}</p>`);
 writeFileSync(new URL("../README.md", here), parts.join("\n\n") + "\n");
