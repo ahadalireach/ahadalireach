@@ -51,6 +51,11 @@ const sections = [
   },
 ];
 
+// Chirpling draws the same mascot from the same name. The picture comes live from its image API,
+// and a click opens the site with this name filled in, so a visitor can make their own.
+const chirpling = "https://chirpling.vercel.app";
+const mascot = { seed: "ahadalireach", label: "Get your own mascot" };
+
 const connect = [["Portfolio", null, site], ["Resume", "file", `${site}/assets/ahad-ali-resume.pdf`], ["LinkedIn", "linkedin", "https://linkedin.com/in/ahadalireach"], ["X", "x", "https://x.com/ahadalireach"], ["Medium", "medium", "https://medium.com/@ahadalireach"], ["Email", "mail", "mailto:ahadali.reach@gmail.com"]];
 
 const icons = { OpenAI: "i-openai", Python: "i-python", FastAPI: "i-fastapi", Twilio: "i-twilio", React: "i-react", "React Native": "i-react", Postgres: "i-postgres", AWS: "i-aws", Django: "i-django", "Next.js": "i-next", TypeScript: "i-ts", Stripe: "i-stripe", "three.js": "i-three", NestJS: "i-nestjs" };
@@ -248,5 +253,8 @@ for (const s of sections) {
   }
   if (s.more) parts.push(`<p>${link(s.more[1], picture(`link-${slug(s.more[0])}`, button([s.more[0], "out"]), s.more[0], 'height="38"', false))}</p>`);
 }
+const mine = `${chirpling}/?me=${mascot.seed}#avatars`;
+const face = `<img src="${safe(`${chirpling}/api/svg?seed=${mascot.seed}&mood=wave&size=120`)}" width="120" alt="A Chirpling mascot, drawn from the name ${mascot.seed}">`;
+parts.push(`<p align="center"><br>${link(mine, face)}<br>${link(mine, picture(`link-${slug(mascot.label)}`, button([mascot.label, "out"]), mascot.label, 'height="38"', false))}</p>`);
 parts.push(`<p align="center"><br>${connect.map((b) => link(b[2], picture(`button-${slug(b[0])}`, button(b, !b[1]), b[0], 'height="40"', false))).join(" ")}</p>`);
 writeFileSync(new URL("../README.md", here), parts.join("\n\n") + "\n");
