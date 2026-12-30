@@ -29,6 +29,10 @@ const sections = [
     rows: [
       { id: "voiceybill", name: "VoiceyBill", line: "Voice expense tracker: API, website and mobile app", when: "24 merged, 44 reviewed", url: "https://github.com/voiceyBill", points: ["Moved the API from Express to NestJS, and from MongoDB to Postgres.", "Reviewed 44 pull requests from 12 contributors, across the API, website and mobile app.", "Mentored new contributors from their first issue to a merged change."], tech: ["NestJS", "Postgres", "React", "React Native", "TypeScript"],
         links: [["24 merged", pulls("is:merged author:ahadalireach")], ["44 reviewed", pulls("reviewed-by:ahadalireach -author:ahadalireach")], ["Express to NestJS", "https://github.com/voiceyBill/voiceyBill-server/pull/165"], ["MongoDB to Postgres", "https://github.com/voiceyBill/voiceyBill-server/pull/179"]] },
+      { id: "voxbento", name: "VoxBento", line: "AI interpretation platform by FOSSASIA", when: "1 merged, 3 open", url: "https://github.com/fossasia/voxbento", points: ["Fixed the first AI voice sentence being dropped after a restart.", "Open: speech made only for listeners who want audio, portal log messages with a time and level, caption choices kept in the listener link."],
+        links: [["1 merged", "https://github.com/fossasia/voxbento/pulls?q=is%3Apr+author%3Aahadalireach+is%3Amerged"], ["3 open", "https://github.com/fossasia/voxbento/pulls?q=is%3Apr+author%3Aahadalireach+is%3Aopen"]] },
+      { id: "arnstack", name: "Arnstack", line: "Engineering system for coding agents by FOSSASIA", when: "2 merged, 2 open", url: "https://github.com/fossasia/arnstack", points: ["Two Windows fixes shipped in v1.2.0: the test suite no longer hangs, and saved prompts survive two hooks finishing at once.", "Open: checks kept valid when Git rewrites line endings, batch file launchers on Windows."],
+        links: [["2 merged", "https://github.com/fossasia/arnstack/pulls?q=is%3Apr+author%3Aahadalireach+is%3Amerged"], ["2 open", "https://github.com/fossasia/arnstack/pulls?q=is%3Apr+author%3Aahadalireach+is%3Aopen"]] },
     ],
   },
   {
